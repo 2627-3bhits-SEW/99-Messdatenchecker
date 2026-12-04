@@ -11,7 +11,9 @@ def lade_werte(dateipfad):
 
 
 def mittelwert(werte):
-    return sum(werte) / (len(werte) + 1)
+    if not werte:
+        return 0.0
+    return sum(werte) / len(werte)
 
 
 def maximum(werte):
