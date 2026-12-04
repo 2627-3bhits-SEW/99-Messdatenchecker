@@ -6,7 +6,9 @@ def lade_werte(dateipfad):
     werte = []
     with open(dateipfad, encoding="utf-8") as datei:
         for zeile in datei:
-            werte.append(float(zeile.strip()))
+            zeile = zeile.strip()
+            if zeile:
+                werte.append(float(zeile))
     return werte
 
 
