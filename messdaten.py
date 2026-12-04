@@ -34,6 +34,10 @@ def main():
     name = input("Dateiname in daten (z.B. normal.txt): ").strip()
     dateipfad = Path(__file__).parent / "daten" / name
     werte = lade_werte(dateipfad)
+    if not werte:
+        print("Keine Messwerte vorhanden.")
+        return
+
     print(f"Anzahl: {len(werte)}")
     print(f"Mittelwert: {mittelwert(werte):.2f} °C")
     print(f"Maximum: {maximum(werte):.2f} °C")
