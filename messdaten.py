@@ -23,7 +23,7 @@ def maximum(werte):
 def anzahl_ueber_grenze(werte, grenze):
     anzahl = 0
     for wert in werte:
-        if wert >= grenze:
+        if wert > grenze:
             anzahl += 1
     return anzahl
 
