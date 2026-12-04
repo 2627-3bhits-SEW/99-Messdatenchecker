@@ -17,11 +17,7 @@ def mittelwert(werte):
 
 
 def maximum(werte):
-    groesster = 0
-    for wert in werte:
-        if wert > groesster:
-            groesster = wert
-    return groesster
+    return max(werte, default=0)
 
 
 def anzahl_ueber_grenze(werte, grenze):
